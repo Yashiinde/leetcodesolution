@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Yashiinde/leetcodesolution/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Yashiinde/leetcodesolution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Yashiinde/leetcodesolution/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/Yashiinde/leetcodesolution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Yashiinde/leetcodesolution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Hash Function
 |  |
@@ -612,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Yashiinde/leetcodesolution/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Yashiinde/leetcodesolution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Yashiinde/leetcodesolution/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/Yashiinde/leetcodesolution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Yashiinde/leetcodesolution/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Yashiinde/leetcodesolution/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/Yashiinde/leetcodesolution/tree/master/3852-smallest-pair-with-different-frequencies) |
@@ -648,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Yashiinde/leetcodesolution/tree/master/3184-count-pairs-that-form-a-complete-day-i) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/Yashiinde/leetcodesolution/tree/master/3438-find-valid-pair-of-adjacent-digits-in-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Yashiinde/leetcodesolution/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/Yashiinde/leetcodesolution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Yashiinde/leetcodesolution/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/Yashiinde/leetcodesolution/tree/master/3852-smallest-pair-with-different-frequencies) |
 | [3866-first-unique-even-element](https://github.com/Yashiinde/leetcodesolution/tree/master/3866-first-unique-even-element) |
