@@ -294,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Yashiinde/leetcodesolution/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Yashiinde/leetcodesolution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Yashiinde/leetcodesolution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Yashiinde/leetcodesolution/tree/master/3894-traffic-signal-color) |
 ## Hash Function
 |  |
 | ------- |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Yashiinde/leetcodesolution/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Yashiinde/leetcodesolution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Yashiinde/leetcodesolution/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Yashiinde/leetcodesolution/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/Yashiinde/leetcodesolution/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/Yashiinde/leetcodesolution/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Yashiinde/leetcodesolution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Yashiinde/leetcodesolution/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
